@@ -254,13 +254,10 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": [
-      "PnID",
-      "pid_kicad"
-    ]
+    "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "PID_Diagram.kicad_pro",
+    "filename": "PID 1.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -428,18 +425,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "PID_Diagram.kicad_sch",
-        "name": "PID_Diagram",
-        "uuid": "7fd8723f-30f5-42f5-a42d-9c599ef96ebc"
+        "filename": "PID 1.kicad_sch",
+        "name": "PID 1",
+        "uuid": "f7ecf7cf-cccc-4101-82c9-84d88efafe0d"
       }
     ],
-    "used_designators": "1,BDK.XXX.1,ENG.1,Engine_Bipropellant1,REG.XXX.1,RTK.XXX.1-2,TNK.XXX.1,U1",
+    "used_designators": "BD1,CV1-5,CYL1,ENG1,N2\\-BD1,PCV1,PRV1,PT1,QD1,REG.XXX.1,TK1,V1,VENT1-2,XV1-5",
     "variants": []
   },
   "sheets": [
     [
-      "7fd8723f-30f5-42f5-a42d-9c599ef96ebc",
-      "PID_Diagram"
+      "f7ecf7cf-cccc-4101-82c9-84d88efafe0d",
+      "PID 1"
     ]
   ],
   "text_variables": {},

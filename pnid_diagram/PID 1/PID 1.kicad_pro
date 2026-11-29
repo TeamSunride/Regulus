@@ -430,7 +430,7 @@
         "uuid": "f7ecf7cf-cccc-4101-82c9-84d88efafe0d"
       }
     ],
-    "used_designators": "BD1,CV1-5,CYL1,ENG1,N2\\-BD1,PCV1,PRV1,PT1,QD1,REG\\-F1,REG.XXX.1,TK1,V1,VENT1-2,XV1-5",
+    "used_designators": "BD1,CV1-5,CYL1,ENG1,N2\\-BD1,PCV1,PRV1,PT1-3,QD1,REG\\-F1,REG.XXX.1,TC\\-OxTank1,TE1,TK1,V1,VENT1-2,XV1-5",
     "variants": []
   },
   "sheets": [

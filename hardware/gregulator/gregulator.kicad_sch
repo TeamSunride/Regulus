@@ -7,6 +7,46 @@
 	(lib_symbols)
 	(wire
 		(pts
+			(xy 138.43 76.2) (xy 138.43 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e026979-cbdd-45ec-83c9-a16c5bceffc1")
+	)
+	(wire
+		(pts
+			(xy 95.25 43.18) (xy 186.69 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16ed2838-ff83-4a85-8526-5128c5e8b26f")
+	)
+	(wire
+		(pts
+			(xy 156.21 96.52) (xy 198.12 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "387f7196-3c22-44a3-824e-70c84771a5db")
+	)
+	(wire
+		(pts
+			(xy 95.25 48.26) (xy 95.25 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f7821d-fd57-4ee9-a02f-4c390ad23cad")
+	)
+	(wire
+		(pts
 			(xy 156.21 57.15) (xy 170.18 57.15)
 		)
 		(stroke
@@ -14,6 +54,36 @@
 			(type default)
 		)
 		(uuid "6059fb38-cc8b-4eb5-861e-3ebf7975afe0")
+	)
+	(wire
+		(pts
+			(xy 198.12 96.52) (xy 198.12 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76455a5f-68a8-4037-b914-c885d9bc0bbf")
+	)
+	(wire
+		(pts
+			(xy 186.69 43.18) (xy 186.69 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9abd6966-e26c-4fce-a4e1-9cbbe159e2a7")
+	)
+	(wire
+		(pts
+			(xy 140.97 76.2) (xy 140.97 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac2a01da-2ed9-400c-835f-135a952c246b")
 	)
 	(wire
 		(pts
@@ -27,6 +97,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 99.06) (xy 156.21 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceca36b5-b595-4e77-adf1-0832aad6ef0d")
+	)
+	(wire
+		(pts
 			(xy 156.21 59.69) (xy 170.18 59.69)
 		)
 		(stroke
@@ -34,6 +114,26 @@
 			(type default)
 		)
 		(uuid "d5f4bd2f-766e-4edb-8923-6691cc042f4c")
+	)
+	(wire
+		(pts
+			(xy 200.66 74.93) (xy 200.66 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26835c0-c0cb-4f92-a8ae-a4f139e4eb6b")
+	)
+	(wire
+		(pts
+			(xy 156.21 62.23) (xy 170.18 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9d4513-b9e1-4442-911d-3858321beaab")
 	)
 	(sheet
 		(at 118.11 92.71)
@@ -71,6 +171,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "FDCAN_RX" input
+			(at 140.97 92.71 90)
+			(uuid "daa815bf-c067-4358-b0f5-5bd574373b51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FDCAN_TX" output
+			(at 138.43 92.71 90)
+			(uuid "b583f29c-f8c7-43e5-bbf8-8b9ae555e3e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CANH" bidirectional
+			(at 156.21 96.52 0)
+			(uuid "6069c836-187d-4668-91c6-bbe690d0d7a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CANL" bidirectional
+			(at 156.21 99.06 0)
+			(uuid "cd0c1676-d032-4bfa-8f86-21244185642b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -117,6 +257,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VBAT" input
+			(at 95.25 48.26 90)
+			(uuid "ad728ff4-1068-4d2a-8923-ca85223248e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -205,6 +355,26 @@
 				(justify right)
 			)
 		)
+		(pin "FDCAN_RX" input
+			(at 138.43 76.2 270)
+			(uuid "e81e289e-f425-4052-90cc-eafb41acf112")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FDCAN_TX" output
+			(at 140.97 76.2 270)
+			(uuid "bc399bdc-c355-4e09-84c7-7bac53dbdcf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "gregulator"
 				(path "/4c03518e-f53b-43e7-b561-455b15aa221e"
@@ -220,7 +390,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -279,6 +448,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "CANH" bidirectional
+			(at 198.12 74.93 270)
+			(uuid "3a259094-ce16-432c-ab4b-2713a80a5bef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANL" bidirectional
+			(at 200.66 74.93 270)
+			(uuid "d1785453-707e-4406-863e-c3d186256cb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRST" input
+			(at 170.18 62.1665 180)
+			(uuid "105d7d09-5501-42e4-b673-420a27468afc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" output
+			(at 186.69 46.99 90)
+			(uuid "7d5a7fc8-bc02-4f29-9446-b9a72d266865")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

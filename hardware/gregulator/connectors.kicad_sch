@@ -1195,6 +1195,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 22.86) (xy 120.65 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf09b78a-33dc-47fb-93fa-bb8760fb4cf4")
+	)
+	(wire
+		(pts
 			(xy 66.04 29.21) (xy 73.66 29.21)
 		)
 		(stroke
@@ -1225,6 +1235,28 @@
 		)
 		(uuid "93df9713-c797-442c-9cc1-fcb1b93b5229")
 	)
+	(hierarchical_label "VBAT"
+		(shape output)
+		(at 120.65 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3404f58-755b-4fe8-955c-247ba074f9fc")
+	)
+	(hierarchical_label "CANH"
+		(shape bidirectional)
+		(at 120.65 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac911f17-4ae3-413a-bedb-1086dc3e923a")
+	)
 	(hierarchical_label "SWO"
 		(shape input)
 		(at 66.04 44.45 0)
@@ -1235,6 +1267,17 @@
 			(justify left)
 		)
 		(uuid "afc89a99-1ff7-4819-8d7b-ecbdf04c9f21")
+	)
+	(hierarchical_label "CANL"
+		(shape bidirectional)
+		(at 120.65 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dbc9563d-3fa3-4a22-9295-ee896975e3c7")
 	)
 	(hierarchical_label "SWCLK"
 		(shape input)
@@ -1702,6 +1745,85 @@
 			(project "gregulator"
 				(path "/4c03518e-f53b-43e7-b561-455b15aa221e/ef610d94-1635-453b-9817-002a876c691a"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 113.03 22.86 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff339f66-0f76-4770-a4b7-8ccdd5c68d52")
+		(property "Reference" "#PWR018"
+			(at 106.68 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 113.03 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c8f691f-f114-4b9d-b12a-95454d09d29f")
+		)
+		(instances
+			(project "gregulator"
+				(path "/4c03518e-f53b-43e7-b561-455b15aa221e/ef610d94-1635-453b-9817-002a876c691a"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)

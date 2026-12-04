@@ -2999,6 +2999,17 @@
 		)
 		(uuid "275340ea-1f41-484c-8ed8-c8dbeb7a8af8")
 	)
+	(hierarchical_label "FDCAN_RX"
+		(shape input)
+		(at 166.37 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d95a985-95ed-4ab8-84fa-c3413ffe375d")
+	)
 	(hierarchical_label "SWO"
 		(shape output)
 		(at 162.56 93.98 180)
@@ -3009,6 +3020,17 @@
 			(justify right)
 		)
 		(uuid "72f12069-8731-4e59-ba96-986a099c9e98")
+	)
+	(hierarchical_label "FDCAN_TX"
+		(shape output)
+		(at 166.37 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b69467ec-5d23-46ee-99e5-2900ec427fce")
 	)
 	(hierarchical_label "SWDIO"
 		(shape output)
@@ -3177,7 +3199,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf6a3006-ce77-467f-ab78-c4484fe5467f")
+			(uuid "cf6a3006-ce77-467f-ab78-c4484fe54680")
 		)
 		(instances
 			(project "gregulator"
@@ -4207,10 +4229,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c56da152-53f6-4580-bfaa-51f6ca80599f")
+			(uuid "c56da152-53f6-4580-bfaa-51f6ca8059a0")
 		)
 		(pin "1"
-			(uuid "e6ae7255-6c62-445b-b6e2-d130ba95d1a7")
+			(uuid "e6ae7255-6c62-445b-b6e2-d130ba95d1a8")
 		)
 		(instances
 			(project "gregulator"
@@ -4288,10 +4310,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c56da152-53f6-4580-bfaa-51f6ca80599f")
+			(uuid "c56da152-53f6-4580-bfaa-51f6ca8059a1")
 		)
 		(pin "1"
-			(uuid "e6ae7255-6c62-445b-b6e2-d130ba95d1a7")
+			(uuid "e6ae7255-6c62-445b-b6e2-d130ba95d1a9")
 		)
 		(instances
 			(project "gregulator"
@@ -5027,10 +5049,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e5014d92-fd0b-4bb3-afd2-9d26663a8603")
+			(uuid "e5014d92-fd0b-4bb3-afd2-9d26663a8604")
 		)
 		(pin "1"
-			(uuid "8af116a2-eb6f-4804-9c37-20b0e0623d89")
+			(uuid "8af116a2-eb6f-4804-9c37-20b0e0623d8a")
 		)
 		(instances
 			(project "gregulator"

@@ -5,13 +5,13 @@ rho_ipa = 785;
 rho_n2o = 880;
 V_copv = 9e-3;
 Pc = 30;
-mdot_ipa = 0.5;
+mdot_ipa = 0.8;
+mdot_n2o = 2;
 
-mdot_n2o = 2.5;
 thermo = [gamma R rho_ipa rho_n2o V_copv Pc mdot_ipa mdot_n2o];
 
 
-burn_time = 8;
+burn_time = 5;
 
 OD = 6*25.4e-3;
 wt = 3.2e-3;

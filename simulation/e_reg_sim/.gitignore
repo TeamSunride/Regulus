@@ -1,3 +1,5 @@
-.slxc
-.asv
-/slprj
+*.slxc
+*.asv
+slprj/
+
+
